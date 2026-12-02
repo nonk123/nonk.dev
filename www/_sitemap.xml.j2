@@ -11,10 +11,10 @@
     </url>
     {% endfor %}
 
-    {% for id, article in blog.articles | items %}
-    {% if not article.hidden and id != blog.default %} {# /blog is covered by the `sections` snippet above #}
+    {% for article in blog.articles %}
+    {% if not article.hidden and article.id != blog.default %} {# /blog is covered by the `sections` snippet above #}
     <url>
-        <loc>{{ base }}/blog/{{ id }}</loc>
+        <loc>{{ base }}/blog/{{ article.id }}</loc>
         <lastmod>{{ article.date_mod if article.date_mod else article.date_pub }}</lastmod>
         <priority>0.7</priority>
     </url>

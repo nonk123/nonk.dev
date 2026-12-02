@@ -1,7 +1,7 @@
 local index = json("blog/index.json")
 
-for id, article in pairs(index.articles) do
-    local contents = read("blog/md/" .. id .. ".txt")
+for _, article in pairs(index.articles) do
+    local contents = read("blog/md/" .. article.id .. ".txt")
     local paragraphs = {}
 
     contents = contents:gsub("(:?^|\n) +([^\n]+)", "%1")
@@ -14,7 +14,7 @@ for id, article in pairs(index.articles) do
     local ctx = {}
 
     local addendum = {
-        id = id,
+        id = article.id,
         default = index.default,
         date_mod = article.date_mod or article.date_pub,
         paragraphs = paragraphs,
@@ -29,9 +29,9 @@ for id, article in pairs(index.articles) do
         ctx[k] = v
     end
 
-    render("blog/_article.html", "blog/" .. id .. ".html", ctx)
+    render("blog/_article.html", "blog/" .. article.id .. ".html", ctx)
 
-    if id == index.default then
+    if article.id == index.default then
         render("blog/_article.html", "blog.html", ctx)
     end
 end
