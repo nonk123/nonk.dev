@@ -1,9 +1,9 @@
-Whenever I push the <code>screenies</code> tag of <a href="https://github.com/nonk123/nonk.dev">my GitHub repo</a>, <a href="https://github.com/nonk123/nonk.dev/tree/master/.github/workflows/screenies.yml">the corresponding workflow</a> runs.
+<p>Whenever I push the <code>screenies</code> tag of <a href="https://github.com/nonk123/nonk.dev">my GitHub repo</a>, <a href="https://github.com/nonk123/nonk.dev/tree/master/.github/workflows/screenies.yml">the corresponding workflow</a> runs.</p>
 
-All it does is download and install <a rel="nofollow" href="https://playwright.dev">Playwright</a> used for captures, run <a href="https://github.com/nonk123/nonk.dev/tree/master/trash/capture.js">the capture script</a>, and commit the resulting PNGs to <code>.github/assets</code>.
+<p>All it does is download and install <a rel="nofollow" href="https://playwright.dev">Playwright</a> used for captures, run <a href="https://github.com/nonk123/nonk.dev/tree/master/trash/capture.js">the capture script</a>, and commit the resulting PNGs to <code>.github/assets</code>.</p>
 
-I then reference them from <a href="https://github.com/nonk123/nonk.dev/tree/master/README.md">my README</a> using the standard Markdown <code>![alt text](image URL)</code> syntax.
+<p>I then reference them from <a href="https://github.com/nonk123/nonk.dev/tree/master/README.md">my README</a> using the standard Markdown <code>![alt text](image URL)</code> syntax.</p>
 
-In the end, to recreate the screenies, I run:
+<p>In the end, to recreate the screenies, I run:</p>
 
 <p><code class="block">git tag -f screenies && git push -f --tags</code></p>

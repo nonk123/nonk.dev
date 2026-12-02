@@ -8,19 +8,6 @@
             "description": "I rant here sometimes."
         },
         {
-            "id": "on-vim",
-            "title": "on Vim and Co.",
-            "date_pub": "2025-01-11",
-            "description": "nonk's early attempts at blogging"
-        },
-        {
-            "id": "overhead",
-            "title": "C call overhead is a lie",
-            "date_pub": "2025-04-30",
-            "date_mod": "2025-05-01",
-            "description": "A based, hot take on interpreted languages interfacing with native code."
-        },
-        {
             "id": "stallion",
             "title": "the Stallion (drink)",
             "date_pub": "2025-06-13",
@@ -51,12 +38,6 @@
             "title": "mario forever!!!",
             "date_pub": "2025-08-26",
             "description": "Check out the linked site!"
-        },
-        {
-            "id": "cooked",
-            "title": "Russia is cooked",
-            "date_pub": "2025-10-22",
-            "description": "the current state of censorship circumvention (TL;DR: COOKED!!!)"
         },
         {
             "id": "tupye-metal",

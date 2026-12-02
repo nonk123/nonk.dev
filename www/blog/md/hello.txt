@@ -1,5 +1,5 @@
-welcome to my blog!
+<p>welcome to my blog!</p>
 
-i rant here sometimes.
+<p>i rant here sometimes.</p>
 
-check out the links below to see my articles:
+<p>check out the links below to see my articles:</p>

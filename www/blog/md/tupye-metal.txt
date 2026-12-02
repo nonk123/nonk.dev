@@ -1,4 +1,4 @@
-listen to the original song <a href="https://youtu.be/vn_-z0JxoCE">on YouTube</a>. the transcribed lyrics are based heavily on <a href="https://vk.ru/topic-24245128_24385894?post=54">this source</a>.
+<p>listen to the original song <a href="https://youtu.be/vn_-z0JxoCE">on YouTube</a>. the transcribed lyrics are based heavily on <a href="https://vk.ru/topic-24245128_24385894?post=54">this source</a>.</p>
 
 <div class="center">
     <p>Купил за крюггеранды души тех,<br>
@@ -14,7 +14,7 @@ listen to the original song <a href="https://youtu.be/vn_-z0JxoCE">on YouTube</a
     <p>Искал чугун, искал сталь<br>
     Я хотел найти металл</p>
 
-    <p>Но все увы не так элементарно<br>
+    <p>Но всё увы не так элементарно<br>
     Как кажется сначала и потом<br>
     Искусство не должно быть элитарно<br>
     Тогда оно о чём-то не о том</p>

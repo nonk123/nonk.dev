@@ -53,13 +53,7 @@
     <p style="margin: 0; text-align: right; font-size: 0.8em;">Posted: <strong>{{ date_pub }}</strong></p>
 </div>
 
-{% for paragraph in paragraphs %}
-    {% if paragraph[0] == "<" -%}
-        {{ paragraph | safe }}
-    {%- else -%}
-        <p>{{ paragraph | safe }}</p>
-    {%- endif %}
-{% endfor %}
+{{ contents | safe }}
 
 {% if id != default %}
     <hr>
