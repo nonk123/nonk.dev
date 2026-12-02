@@ -1,6 +1,7 @@
 {
     "editor.formatOnSave": true,
     "editor.formatOnSaveMode": "file",
+    "editor.wordWrapColumn": 120,
     "Lua.workspace.library": [
         "_sanity.lua"
     ],
@@ -9,13 +10,15 @@
         "**/*.html.j2": "jinja-html"
     },
     "search.exclude": {
-        "www/assets/ruffle/**": true,
+        "www/assets/ruffle/**": true
     },
     "[html]": {
-        "editor.formatOnSave": false
+        "editor.formatOnSave": false,
+        "editor.wordWrap": "wordWrapColumn"
     },
     "[jinja-html]": {
-        "editor.formatOnSave": false
+        "editor.formatOnSave": false,
+        "editor.wordWrap": "wordWrapColumn"
     },
     "[scss]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
