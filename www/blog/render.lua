@@ -7,7 +7,7 @@ for _, article in pairs(index.articles) do
         id = article.id,
         default = index.default,
         date_mod = article.date_mod or article.date_pub,
-        contents = read("blog/md/" .. article.id .. ".txt"),
+        contents = read("blog/md/" .. article.id .. ".html"),
         articles = index.articles,
     }
 

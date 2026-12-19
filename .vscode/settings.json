@@ -6,7 +6,6 @@
         "_sanity.lua"
     ],
     "files.associations": {
-        "**/blog/md/*.txt": "html",
         "**/*.html.j2": "jinja-html"
     },
     "search.exclude": {
